@@ -1,0 +1,38 @@
+.new-sounds-gallery {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin: 25px 0;
+}
+
+.new-sounds-gallery img {
+    width: 100%;
+    max-width: 800px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+header {
+    background: #101e3b;
+    color: white;
+    padding: 60px 10%;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 38px;
+    margin-bottom: 25px;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
