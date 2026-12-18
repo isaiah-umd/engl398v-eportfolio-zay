@@ -1,3 +1,81 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #e6f5fc;
+    color: #173b59;
+}
+
+/* Gradient header */
+header {
+    background: linear-gradient(
+        120deg,
+        #168bd2,
+        #65c8f2,
+        #a4e4fa
+    );
+    color: white;
+    text-align: center;
+    padding: 75px 20px;
+}
+
+header h1 {
+    font-size: 42px;
+    margin-bottom: 12px;
+}
+
+header p {
+    font-size: 17px;
+}
+
+/* Main content */
+main {
+    max-width: 950px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+/* White content cards */
+section {
+    background: white;
+    padding: 30px;
+    margin-bottom: 25px;
+    border-radius: 14px;
+    box-shadow: 0 4px 15px rgba(31, 91, 125, 0.08);
+}
+
+section h2 {
+    color: #168bd2;
+    margin-top: 0;
+}
+
+/* Artifact styling */
+article {
+    padding: 20px 0;
+    border-bottom: 1px solid #dcecf4;
+}
+
+article:last-child {
+    border-bottom: none;
+}
+
+/* Links */
+a {
+    color: #168bd2;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #075b91;
+    text-decoration: underline;
+}
+
+/* New Sounds photo gallery */
 .new-sounds-gallery {
     display: flex;
     gap: 20px;
@@ -14,25 +92,9 @@
     border-radius: 10px;
 }
 
-header {
-    background: #101e3b;
-    color: white;
-    padding: 60px 10%;
+/* Footer */
+footer {
     text-align: center;
-}
-
-header h1 {
-    font-size: 38px;
-    margin-bottom: 25px;
-}
-
-nav {
-    display: flex;
-    justify-content: center;
-    gap: 25px;
-}
-
-nav a {
-    color: white;
-    text-decoration: none;
+    padding: 25px;
+    color: #52758b;
 }
